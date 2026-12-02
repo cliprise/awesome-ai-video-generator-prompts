@@ -8,6 +8,18 @@ This resource is built for people searching for better ways to use an **AI video
 
 ---
 
+<!-- CLIPRISE_PRODUCTION_LIBRARY_START -->
+## Put the prompts into a finished video
+
+A strong prompt specifies a shot; a production workflow connects multiple shots into a coherent video. Use the following companion guides to plan the edit, preserve continuity and review output before publishing.
+
+- [Storyboard and shot planning](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/storyboarding.md) — Translate a narrative into a practical sequence.
+- [Cinematic AI filmmaking](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/cinematic-ai-film.md) — Match lighting, character identity and screen direction across shots.
+- [Export quality control](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/export-quality-control.md) — Inspect frame geometry, motion, audio and delivery formats.
+
+[Browse the complete creative production library](https://github.com/cliprise/cliprise-ai-workflows).
+<!-- CLIPRISE_PRODUCTION_LIBRARY_END -->
+
 ## Quick links
 
 | Need | Best starting point |
